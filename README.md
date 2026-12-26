@@ -27,7 +27,7 @@ I'm deeply detail-oriented and take pride in getting things right, not just gett
 - Normalized 2M+ records using R (tidyr, dplyr) to improve data pipeline performance
 
 ### Mathematical Finance Division · Private Equity & Venture Capital Club, USF
-*Jan 2026 - Present · Tampa, FL*
+*Jan 2026 - May 2026 · Tampa, FL*
 
 - Applying linear algebra, stochastic processes, and probability to trading strategies using Python (NumPy, Pandas, SciPy, yfinance)
 
