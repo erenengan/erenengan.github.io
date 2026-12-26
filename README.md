@@ -35,7 +35,8 @@ I'm deeply detail-oriented and take pride in getting things right, not just gett
 *Jan 2024 - May 2024 · Tampa, FL*
 
 - Improved trade signal accuracy by **20%** via backtesting a Python-based strategy combining RSI and Bollinger Bands for trend reversal detection
-- Conducted market research across macroeconomics, equities, fixed income, and commodities to identify trading opportunities
+- Conducted market research across macroeconomics, equities, fixed income, and commodities to identify trading opportunitie
+  
 ---
 
 ## Research
