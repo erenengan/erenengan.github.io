@@ -43,14 +43,17 @@ I'm deeply detail-oriented and take pride in getting things right, not just gett
 ### Undergraduate Research Assistant · BDA Lab, University of South Florida
 *Jul 2026 - Present · Tampa, FL*
 
-- Engineered a reproducible R pipeline turning **11 tables** of the 2024 NEMSIS national EMS database into a **500K+ record** analysis dataset, screening **30+ variables** for research fit
-- Decoded **90%+** of clinical codes by mapping ICD-10-CM, RxNorm and SNOMED CT releases in R, powering the lab's original study of age-related differences in EMS demand
+- Built a Python (Polars) and DuckDB pipeline converting **60M** EMS records across **11** SAS tables into one analysis-ready row per record, with automated row-count, duplicate and file checks
+- Decoded diagnosis, medication and procedure codes using ICD-10, RxNorm and SNOMED CT, and created reproducible **20%** (12M) and **1%** (600K) samples checked against the full dataset
+- Investigated missing-data patterns across **23 variables** in **602,986 records** in R, finding missing age co-occurred with blank provider impression (**96.9%** vs. **8.3%** when age was present), and validated that variable values were plausible
 
-### Undergraduate Research Assistant · Dr. Cheng's Lab, University of South Florida
+### Undergraduate Research Assistant · Dr. Feng Cheng's Lab, Taneja College of Pharmacy, University of South Florida
 *Oct 2026 - Present · Tampa, FL*
 
-- Standardized **1,566 drug names** across **61K+ case mentions** with **94.5% multi-source consensus** by automating RxNorm and PubChem PUG REST API lookups in R
-- Built an R safety-signal detection framework scoring every CBD drug–reaction pair with **5 pharmacovigilance methods** (IC, ROR, PRR, lift, Bayesian EBGM)
+- Analyzed **108** mouse microarray samples in Python to compare gene responses to 3 zinc forms across 4 doses and 3 time points, selecting among **28 model designs** by cross-validation
+- Applied limma differential expression, WGCNA co-expression networks and GSEA pathway analysis across **13,941 probes** to characterize how responses to each zinc form change over time (manuscript in preparation)
+- Screened **18,761** cannabidiol (CBD) adverse-event cases in R with **5 signal-detection measures** (ROR, PRR, IC, EBGM, lift), flagging **1,101** drug–reaction pairs on all five
+
 ---
 
 ## Projects
