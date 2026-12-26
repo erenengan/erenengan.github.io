@@ -1,7 +1,7 @@
 # Ngan Vu — Portfolio
 
 **Applied Mathematics & Quantitative Economics @ University of South Florida**  
-Expected Graduation: May 2027 · GPA: 3.94/4.00
+Expected Graduation: May 2027 · GPA: 3.95/4.00
 
 📍 Tampa, FL · 📧 nganvtt.0110@gmail.com · [LinkedIn](https://linkedin.com/in/erenevu) · [GitHub](https://github.com/erenengan)
 
